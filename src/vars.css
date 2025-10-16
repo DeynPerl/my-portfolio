@@ -1,0 +1,67 @@
+:root {
+  /* Colours */
+  --color-text: #fff;
+  --color-primary: #98BFD0; /*button*/
+  --color-secondary: #98BFD0; /*experience&contact*/
+  --color-dark: #BCB9DB; /*SKILLS*/
+  --color-bg: #78ACC1; /*bgcolor
+
+  /* Fonts */
+  --font-roboto: "Roboto";
+}
+
+/* 
+#61678B
+#8488B5 --BUTTON
+#BCB9DB --SKILLS
+#DEDEEA
+#78ACC1 --BG
+#98BFD0 --CONTACT
+#7164B4
+#8F9FE4*/
+/* --- Theme & Background --- */
+:root {
+  --bg-gradient: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+  --card-bg: rgba(255,255,255,0.85);
+  --text: #1f2937;
+}
+.dark {
+  --bg-gradient: linear-gradient(135deg, #0f172a 0%, #071029 100%);
+  --card-bg: rgba(17,24,39,0.6);
+  --text: #e6eef8;
+}
+
+body {
+  background: var(--bg-gradient);
+  color: var(--text);
+  transition: background 300ms ease, color 300ms ease;
+}
+
+/* card surfaces */
+.card-surface {
+  background: var(--card-bg);
+  backdrop-filter: blur(6px);
+  transition: background 300ms ease, transform 200ms ease, box-shadow 200ms ease;
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.fade-in { animation: fadeInUp 600ms ease both; }
+
+/* Theme toggle button */
+.theme-toggle {
+  background: transparent;
+  border: 1px solid rgba(0,0,0,0.08);
+  padding: 6px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-left: 12px;
+}
+.dark .theme-toggle { border-color: rgba(255,255,255,0.12); }
+

@@ -1,0 +1,28 @@
+[
+  {
+    "role": "School Project",
+    "organisation": "PHP",
+    "startDate": "It Fundamentals",
+    "endDate": "May, 2024",
+    "experiences": ["Designed a mini inventory system for a small retail store using MySQL and PHP."],
+    "imageSrc": "about/cursorIcon.png"
+  },
+  {
+    "role": "Personal Project",
+    "organisation": "Visual Studio Code",
+    "startDate": "Self-Initiated",
+    "endDate": "Ongoing",
+    "experiences": ["Built a personal portfolio website using HTML, CSS, and basic JavaScript."],
+    "imageSrc": "about/cursorIcon.png"
+  },
+  {
+    "role": "Likhamon Pitching Competition",
+    "organisation": "Likhamon Ideathon 2024-2025",
+    "startDate": "University",
+    "endDate": "November, 2024",
+    "experiences": [
+      "Participated and became part of the progress."
+    ],
+    "imageSrc": "about/cursorIcon.png"
+  }
+]

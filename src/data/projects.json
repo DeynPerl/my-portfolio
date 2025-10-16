@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Sample",
+    "imageSrc": "projects/activity_2_sample_output.png",
+    "description": "This is a project made to assess our activity in school.",
+    "skills": ["HTML", "CSS", "JAVASCRIPT"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  },
+  {
+    "title": "HAM SHOTS APP",
+    "imageSrc": "projects/HERO MINDORO.jpg",
+    "description": "Ham Shots is a modern photography booking app designed to let users easily capture their best moments. It allows clients to browse photo packages, schedule sessions, and confirm bookings with just a few taps. Featuring an elegant minimalist design, the app provides a seamless experience from choosing a package to receiving booking confirmation.  .",
+    "skills": ["HTML", "CSS", "JAVASCRIPT"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  },
+  {
+    "title": "Kupal Cafe",
+    "imageSrc": "projects/DIANE PEARL CASTRODES.jpg",
+    "description": "Kupal Caffé is a cozy and stylish mobile coffee ordering app that brings your favorite drinks right to your doorstep. Users can create an account, log in, browse the menu, and order customized beverages quickly. The design combines warm tones and smooth navigation for an inviting café experience online..",
+    "skills": ["HTML", "CSS", "JAVASCRIPT"],
+    "demo": "https://www.example.com",
+    "source": "https://www.github.com"
+  }
+]
